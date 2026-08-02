@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: "Rubik", sans-serif;
+    background-color: #e2c8ba;
+}
+
+.main-form {
+    background-color: #B89685;
+    color: #504746;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+    padding: 2em 1em;
+}
+
+.form-item {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.form-item label {
+    width: 40%;
+    padding-left: 2em;
+}
+
+input, textarea {
+    width: 40%;
+    padding: 1em;
+    background-color: #faccd1;
+    border: 1px solid #504746;
+    border-radius: 1em;
+    outline: none;
+    resize: none;
+}
+
+.error-message {
+    color: rgb(219, 51, 51);
+    width: 100%;
+    text-align: end;
+    font-size: 0.8em;
+}
+
+form button {
+    padding: 1em 2em;
+    border: 1px solid #504746;
+    border-radius: 2em;
+    background-color: #81AE9D;
+    color: #504746;
+}
+
+form button:hover {
+    color: #B89685;
+    background-color: #679289;
+}
+
+.main-list {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+    padding: 2em;
+    margin: 0;
+}
+
+.main-list li {
+    border: 2px solid #504746;
+    border-radius: 0.5em;
+    padding: 1em;
+    box-sizing: border-box;
+    width: 100%;
+}
