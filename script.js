@@ -59,13 +59,13 @@ postsList.addEventListener("click", (event) => {
 form.addEventListener("submit", (event) => {
     event.preventDefault();
 
-    if (titleInput.value.trim() === "") {
+    if (!titleInput.validity.valid) {
         titleError.textContent = titleInput.validationMessage;
     } else {
         titleError.textContent = "";
     }
 
-    if (contentText.value.trim() === "") {
+    if (!contentText.validity.valid) {
         contentError.textContent = contentText.validationMessage;
     } else {
         contentError.textContent = "";
