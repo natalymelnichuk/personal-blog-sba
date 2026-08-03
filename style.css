@@ -33,7 +33,7 @@ form {
 input, textarea {
     width: 40%;
     padding: 1em;
-    background-color: #faccd1;
+    background-color: #ffd9dc;
     border: 1px solid #504746;
     border-radius: 1em;
     outline: none;
@@ -51,13 +51,12 @@ form button {
     padding: 1em 2em;
     border: 1px solid #504746;
     border-radius: 2em;
-    background-color: #81AE9D;
+    background-color: #ffd9dc;
     color: #504746;
 }
 
 form button:hover {
-    color: #B89685;
-    background-color: #679289;
+    background-color: #f9b1b7;
 }
 
 .main-list {
@@ -76,4 +75,37 @@ form button:hover {
     padding: 1em;
     box-sizing: border-box;
     width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 1em;
+}
+
+.post-text {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    word-break: normal;
+    overflow-wrap: break-word;
+    word-break: break-all;
+}
+
+.post-btns {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-around;
+}
+
+.post-btns button {
+    width: 100%;
+    background-color: transparent;
+    padding: 0.5em 1em;
+    border-radius: 2em;
+    border: 2px solid #504746;
+}
+
+.post-btns button:hover {
+    background-color: #ffd9dc;
 }
